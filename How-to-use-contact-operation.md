@@ -1,12 +1,12 @@
 # In-detail crud operation.
 ### In userController.js file, I've written the method for storing the user data in DATABASE.
-And this method is user the name of "**userContact**".
+And this method is user the name of "**addContactData**".
 
 # In- Route directory
 ### In userRouter.js file, I've written the end-point for the contact page. I've used the "**post**" method to secure the user data
 
 # End-Point:
-### Here, the end-point for the contact page is "**/addContactData**"
+### Here, the end-point for the contact page is "**/submitContact**"
 ## what are the fields I've taken in the DATABASE:
 ### userName : To store the name of user 🥰 
 ### userNumber : To store the Number of user ☎️ 
@@ -18,7 +18,7 @@ And this method is user the name of "**userContact**".
 ## step-1
 ### first you need to select "**POST**" method
 ## step-2
-### In the url you need to type as it as _http://localhost:5000/addContactData_
+### In the url you need to type as it as _http://localhost:5000/submitContact_
 ## step-3
 ### select "**BODY**" and Type as "**JSON**"
 ## step-4
