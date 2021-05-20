@@ -1,18 +1,18 @@
 # In-detail crud operation.
-### In userController.js file, I've written the method for storing the user data in DATABASE.
+### In enquiryController.js file, I've written the method for storing the user data in DATABASE.
 And this method is user the name of "**addContactData**".
 
 # In- Route directory
-### In userRouter.js file, I've written the end-point for the contact page. I've used the "**post**" method to secure the user data
+### In enquiryRouter.js file, I've written the end-point for the contact page. I've used the "**post**" method to secure the user data
 
 # End-Point:
 ### Here, the end-point for the contact page is "**/submitContact**"
 ## what are the fields I've taken in the DATABASE:
-### userName : To store the name of user 🥰 
-### userNumber : To store the Number of user ☎️ 
-### userMailId : To store the Mail-Id of user 📬 
-### userDescription : To store message  ✍️ 
-### date : It'll automatically store no need to write 📅 
+### userName : To store the name of user  
+### userNumber : To store the Number of user 
+### userMailId : To store the Mail-Id of user 
+### userDescription : To store message  
+### date : It'll automatically store no need to write 
 
 #How to use the This End-point in postman:
 ## step-1
